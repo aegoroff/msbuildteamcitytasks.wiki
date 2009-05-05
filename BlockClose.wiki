@@ -1,9 +1,8 @@
 #summary Block closing message
 
-= BlockClose =
+= Desription =
 
 Block closing message. Blocks are used to group several messages in the build log.
-
 
 = Details =
 
