@@ -1,0 +1,20 @@
+#summary One-sentence summary of this page.
+
+= BlockClose =
+
+Block closing message. Blocks are used to group several messages in the build log.
+
+
+= Details =
+
+{{{
+<BlockClose Name="b1" />
+}}}
+
+{{{
+<BlockClose
+       IsAddTimestamp="true"
+       FlowId="1"
+       Name="b1"
+/>
+}}}
