@@ -1,0 +1,22 @@
+#summary Publish (upload) artifact(s) to JetBrains TeamCity server
+
+= Introduction =
+
+Another cool feature of service messages is that now you can publish build artifacts, while the build is still running.
+
+= Details =
+
+Publish several artifacts.
+{{{
+<PublishArtifacts
+    Artifacts="File1.zip;File2.zip"
+/>
+}}}
+Publish several artifacts full example (with all optional attributes)
+{{{
+<PublishArtifacts
+    IsAddTimestamp="true"
+    FlowId="1"
+    Artifacts="File1.zip;File2.zip"
+/>
+}}}
