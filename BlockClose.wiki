@@ -7,10 +7,11 @@ Block closing message. Blocks are used to group several messages in the build lo
 
 = Details =
 
+Closes block
 {{{
 <BlockClose Name="b1" />
 }}}
-
+Closes block full example (with all optional attributes)
 {{{
 <BlockClose
        IsAddTimestamp="true"
