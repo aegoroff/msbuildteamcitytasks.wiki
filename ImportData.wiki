@@ -10,12 +10,12 @@ If you prefer to call the FxCop tool directly from the script, not as a build ru
 
 Supported Type attribute values are:
 
-  * junit for JUnit Ant task XML reports
-  * surefire for Maven Surefire XML reports
-  * nunit for NUnit-Console XML reports
-  * findBugs for FindBugs inspections XML reports
-  * pmd for PMD inspections XML reports
-  * FxCop for FxCop inspections XML reports
+  * *junit* for JUnit Ant task XML reports
+  * *surefire* for Maven Surefire XML reports
+  * *nunit* for NUnit-Console XML reports
+  * *findBugs* for FindBugs inspections XML reports
+  * *pmd* for PMD inspections XML reports
+  * *FxCop* for FxCop inspections XML reports
 
 Imports data from FxCop generated file
 {{{
