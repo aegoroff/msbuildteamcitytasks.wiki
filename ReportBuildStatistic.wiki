@@ -23,3 +23,12 @@ Reports statistic into TeamCity full example (with all optional attributes).
     Value="12.1"
 />
 }}}
+Here is an example to report coverage statistic that are taken from NCoverExplorer xml report file:
+{{{
+<XmlRead
+	XPath="/coverageReport/project/@coverage"
+	XmlFileName="full_path_to_ncover_explorer_report.xml">
+	<Output TaskParameter="Value" PropertyName="NCoverCoverage" />
+</XmlRead>
+<ReportBuildStatistic Key="NCoverCoverage" Value="$(NCoverCoverage)"/>
+}}}
