@@ -4,6 +4,8 @@
 
 This task has been created because Google unit test framework (http://code.google.com/p/googletest/) is not supported by TeamCity directly but TC has an excellent feature to integrate any test framework so this task helps do that.
 
+*IMPORTANT:* Only test "suited" (all tests must be organized into suites) configuration supported so faer
+
 
 = Details =
 
