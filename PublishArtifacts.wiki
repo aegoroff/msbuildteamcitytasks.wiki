@@ -12,6 +12,17 @@ Publish several artifacts.
     Artifacts="File1.zip;File2.zip"
 />
 }}}
+or the same in more readable form:
+{{{
+<ItemGroup>
+   <Artifact Include="File1.zip" />
+   <Artifact Include="File2.zip" />
+</ItemGroup>
+
+<PublishArtifacts
+    Artifacts="@(Artifact)"
+/>
+}}}
 Publish several artifacts full example (with all optional attributes)
 {{{
 <PublishArtifacts
