@@ -16,6 +16,8 @@ Supported Type attribute values are:
   * *findBugs* for FindBugs inspections XML reports
   * *pmd* for PMD inspections XML reports
   * *FxCop* for FxCop inspections XML reports
+  * *dotNetCoverage* Starting with TeamCity 5.0, NUnit Test Launcher bundles support for .NET code coverage using NCover and PartCover coverage engines.
+
 
 Imports data from FxCop generated file
 {{{
@@ -33,3 +35,12 @@ Imports data from FxCop generated file full example (with all optional attribute
     Path="C:\FxCop.xml" 
 />
 }}}
+Imports data from NCover generated file
+{{{
+<ImportData
+    Type="dotNetCoverage"
+    Path="C:\Ncover.xml" 
+    Tool="ncover" 
+/>
+}}}
+*IMPORTANT NOTE:* If you set Tool property you must set Type to *dotNetCoverage* because it's the only type that supports this. If you set it to other type you'll get an exception
