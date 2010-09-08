@@ -26,13 +26,13 @@ Configures .NET coverage processing using NCover 1.x tool full example
 }}}
 ReportType property can accept following values: None, ModuleSummary, ModuleNamespaceSummary, ModuleClassSummary, ModuleClassFunctionSummary, ModuleClassFunctionSummary
 ReportOrder property can be:
-                  0 = Name
-                  1 = ClassLine
-                  2 = CoveragePercentageAscending
-                  3 = CoveragePercentageDescending
-                  4 = UnvisitedSequencePointsAscending
-                  5 = UnvisitedSequencePointsDescending
-                  6 = VisitCountAscending
-                  7 = VisitCountDescending
-                  8 = FunctionCoverageAscending
-                  9 = FunctionCoverageDescending
+ * 0 = Name
+ * 1 = ClassLine
+ * 2 = CoveragePercentageAscending
+ * 3 = CoveragePercentageDescending
+ * 4 = UnvisitedSequencePointsAscending
+ * 5 = UnvisitedSequencePointsDescending
+ * 6 = VisitCountAscending
+ * 7 = VisitCountDescending
+ * 8 = FunctionCoverageAscending
+ * 9 = FunctionCoverageDescending
