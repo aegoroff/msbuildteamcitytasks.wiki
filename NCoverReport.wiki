@@ -23,5 +23,5 @@ Configures .NET coverage processing using NCover 1.x tool full example
        ReportType="1"
        ReportOrder="1"
 />
-
 }}}
+ReportType property can accept following values: None, ModuleSummary, ModuleNamespaceSummary, ModuleClassSummary, ModuleClassFunctionSummary, ModuleClassFunctionSummary
