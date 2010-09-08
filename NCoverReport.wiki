@@ -20,11 +20,12 @@ Configures .NET coverage processing using NCover 1.x tool full example
        NCoverExplorerPath="C:\Program Files\NCoverExplorer"
        XmlReportPath="D:\project\ncover.xml"
        Arguments="arguments"
-       ReportType="1"
-       ReportOrder="1"
+       ReportType="ModuleClassFunctionSummary"
+       ReportOrder="0"
 />
 }}}
-ReportType property can accept following values: None, ModuleSummary, ModuleNamespaceSummary, ModuleClassSummary, ModuleClassFunctionSummary, ModuleClassFunctionSummary
+ReportType property can accept following values: *None*, *ModuleSummary*, *ModuleNamespaceSummary*, *ModuleClassSummary*, *ModuleClassFunctionSummary*, *ModuleClassFunctionSummary*
+
 ReportOrder property can be:
  * 0 = Name
  * 1 = ClassLine
