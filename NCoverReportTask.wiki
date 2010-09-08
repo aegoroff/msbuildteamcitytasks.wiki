@@ -9,14 +9,14 @@ Since TeamCity 5.1 you can alternatively configure .NET coverage processing by m
 
 Configures .NET coverage processing using NCover 1.x tool
 {{{
-<NCoverReportTask
+<NCoverReport
        NCoverExplorerPath="C:\Program Files\NCoverExplorer"
        XmlReportPath="D:\project\ncover.xml"
 />
 }}}
 Configures .NET coverage processing using NCover 1.x tool full example 
 {{{
-<NCoverReportTask
+<NCoverReport
        NCoverExplorerPath="C:\Program Files\NCoverExplorer"
        XmlReportPath="D:\project\ncover.xml"
        Arguments="arguments"
