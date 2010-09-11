@@ -1,0 +1,12 @@
+#summary List of project versions
+
+=Version 1.1=
+ # New task [RunGoogleTests]
+ # New task [NCoverReport]
+ # New task [NCover3Report]
+ # New task [PartCoverReport]
+ # New task [RunPartCoverage]
+ # Code coverage improvements
+
+=Version 1.0=
+First public version
