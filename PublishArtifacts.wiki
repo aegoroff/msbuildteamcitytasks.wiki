@@ -3,9 +3,9 @@
 = Introduction =
 
 Another cool feature of service messages is that now you can publish build artifacts, while the build is still running. Artifacts should adhere following format:
-
-*file_name|directory_name|wildcard [ => target_directory|target_archive ]*
-
+{{{
+file_name|directory_name|wildcard [ => target_directory|target_archive ]
+}}}
 <p/>Details [http://confluence.jetbrains.net/display/TCD5/Build+Artifact in TeamCity documentation].
 
 = Details =
