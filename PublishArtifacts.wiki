@@ -6,7 +6,7 @@ Another cool feature of service messages is that now you can publish build artif
 
 *file_name|directory_name|wildcard [ => target_directory|target_archive ]*
 
-<p/>Details <a href="http://confluence.jetbrains.net/display/TCD5/Build+Artifact">in TeamCity documentation</a>.
+<p/>Details [http://confluence.jetbrains.net/display/TCD5/Build+Artifact in TeamCity documentation].
 
 = Details =
 
