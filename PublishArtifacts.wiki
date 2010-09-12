@@ -31,3 +31,14 @@ Publish several artifacts full example (with all optional attributes)
     Artifacts="File1.zip;File2.zip"
 />
 }}}
+Publish several artifacts complex example
+{{{
+<ItemGroup>
+    <Artifact Include="File1.zip" />
+    <Artifact Include="File2.zip" />
+    <Artifact Include="File3.zip => Path" />
+</ItemGroup>
+<PublishArtifacts
+    Artifacts="@(Artifact)"
+/>
+}}}
