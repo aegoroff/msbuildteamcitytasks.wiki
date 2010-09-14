@@ -1,5 +1,11 @@
 #summary List of project versions
 
+=Version 2.0 alpha=
+ # Migration to .NET Framework 3.5 (2.0 is not supported)
+ # Internal namespaces refactoring
+ # Internal code refactorings using .NET 3.5 new features like LINQ etc.
+ # More unit tests to improve quality
+
 =Version 1.1=
  # New task [RunGoogleTests]
  # New task [NCoverReport]
