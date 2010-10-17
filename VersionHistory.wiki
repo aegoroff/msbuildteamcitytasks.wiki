@@ -1,5 +1,10 @@
 #summary List of project versions
 
+=Version 2.0 beta (17.10.2010)=
+ # New tasks that enables/disables service messages processing (available since TC 6.0)
+ # New tasks that report compilation messages (available since TC 6.0)
+ # Many internal code refactorings
+
 =Version 2.0 alpha (14.09.2010)=
  # Migration to .NET Framework 3.5 (2.0 is not supported)
  # Internal namespaces refactoring
