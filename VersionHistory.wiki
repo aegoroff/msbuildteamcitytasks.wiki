@@ -1,5 +1,8 @@
 #summary List of project versions
 
+=Version 2.0 (11.12.2010)=
+ # Cosmetics and more testing in real environment without any fault
+
 =Version 2.0 beta (17.10.2010)=
  # New tasks that enables/disables service messages processing (available since TC 6.0)
  # New tasks that report compilation messages (available since TC 6.0)
