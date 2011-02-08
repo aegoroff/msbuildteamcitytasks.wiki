@@ -1,5 +1,15 @@
 #summary List of project versions
 
+=Version 2.1 (08.02.2011)=
+ # New task [TestStarted]
+ # New task [TestFinished]
+ # New task [TestSuiteStarted]
+ # New task [TestSuiteFinished]
+ # New task [TestStdOut]
+ # New task [TestStdErr]
+ # New task [TestIgnored]
+ # New task [TestFailed]
+
 =Version 2.0 (11.12.2010)=
  # Cosmetics and more testing in real environment without any fault
 
