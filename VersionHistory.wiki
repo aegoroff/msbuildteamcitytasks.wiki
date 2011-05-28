@@ -1,5 +1,8 @@
 #summary List of project versions
 
+=Version 2.2 (28.05.2011)=
+ # New report types from TeamCity 6.5 supported
+
 =Version 2.1 (08.02.2011)=
  # New task [TestStarted]
  # New task [TestFinished]
