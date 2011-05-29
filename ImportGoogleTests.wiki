@@ -2,7 +2,7 @@
 
 = Introduction =
 
-This task has been created because Google unit test framework (http://code.google.com/p/googletest/) is not supported by TeamCity directly but TC has an excellent feature to integrate any test framework so this task helps do that. *2.2 version supports only TeamCity 6.5 and higher* Use 2.1 for previous TeamCity versions.
+This task has been created because Google unit test framework (http://code.google.com/p/googletest/) is not supported by TeamCity directly but TC has an excellent feature to integrate any test framework so this task helps do that. *2.2 version supports only TeamCity 6.5 and higher*. Use 2.1 for previous TeamCity versions.
 
 = Details =
 
