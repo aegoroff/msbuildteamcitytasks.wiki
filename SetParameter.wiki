@@ -1,0 +1,22 @@
+#summary Build number setting
+
+= Introduction =
+
+By using dedicated service message in your build script, you can dynamically update some build parameters right from a build step, so that following build steps will run with modified set of build parameters.
+
+
+= Details =
+
+Sets build parameter "n1"
+{{{
+<SetParameter Name="n1" Value="value" />
+}}}
+Sets build parameter "n1" full example (with all optional attributes)
+{{{
+<SetParameter
+    IsAddTimestamp="true"
+    FlowId="1"
+    Name="n1"
+	Value="v1"
+/>
+}}}
