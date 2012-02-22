@@ -1,5 +1,8 @@
 #summary List of project versions
 
+=Version 2.3 (22.02.2012)=
+ # New task [SetParameter]
+
 =Version 2.2 (28.05.2011)=
  # New report types from TeamCity 6.5 supported
 
