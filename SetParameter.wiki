@@ -28,3 +28,11 @@ Sets build parameter "n1" full example (with all optional attributes)
 	Value="v1"
 />
 }}}
+Sets environment variable VAR1
+{{{
+<SetParameter Name="env.VAR1" Value="value" />
+}}}
+Sets system property prop1
+{{{
+<SetParameter Name="system.prop1" Value="value" />
+}}}
