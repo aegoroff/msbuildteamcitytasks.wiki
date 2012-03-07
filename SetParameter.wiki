@@ -1,4 +1,4 @@
-#summary Build number setting
+#summary Setting build parameter
 
 = Introduction =
 
