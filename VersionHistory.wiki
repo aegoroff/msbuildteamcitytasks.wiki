@@ -7,21 +7,21 @@
  # New report types from TeamCity 6.5 supported
 
 =Version 2.1 (08.02.2011)=
- # New task [TestStarted]
- # New task [TestFinished]
- # New task [TestSuiteStarted]
- # New task [TestSuiteFinished]
- # New task [TestStdOut]
- # New task [TestStdErr]
- # New task [TestIgnored]
- # New task [TestFailed]
+ # New task [TestStarted] (Issue #9)
+ # New task [TestFinished] (Issue #9)
+ # New task [TestSuiteStarted] (Issue #9)
+ # New task [TestSuiteFinished] (Issue #9)
+ # New task [TestStdOut] (Issue #9)
+ # New task [TestStdErr] (Issue #9)
+ # New task [TestIgnored] (Issue #9)
+ # New task [TestFailed] (Issue #9)
 
 =Version 2.0 (11.12.2010)=
  # Cosmetics and more testing in real environment without any fault
 
 =Version 2.0 beta (17.10.2010)=
- # New tasks that enables/disables service messages processing (available since TC 6.0)
- # New tasks that report compilation messages (available since TC 6.0)
+ # New tasks that enables/disables service messages processing (available since TC 6.0) Issue #7
+ # New tasks that report compilation messages (available since TC 6.0)  Issue #8
  # Many internal code refactorings
 
 =Version 2.0 alpha (14.09.2010)=
