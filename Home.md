@@ -15,7 +15,7 @@ There are following tasks implemented:
   * [[Run Google Tests]] - Runs Google test (http://code.google.com/p/googletest/) executable and integrate results into TC. *Only for versions 1.1 and newer*. *2.2 version supports only TC 6.5 and higher*
   * [[Publish Artifacts]] - Publish (upload) artifact(s) to JetBrains TeamCity server
   * [[Report Build Statistic]] - Represents common statistic reporter into TeamCity
-  * [[ReportMessage]] - Reports messages for build log
+  * [[Report Message]] - Reports messages for build log
   * *[[Cover Report]]* - Manually configures .NET coverage processing using NCover 1.x tool. *Only for versions 1.1 and newer*
   * *[[Cover3 Report]]* - Manually configures .NET coverage processing using NCover 3 tool. *Only for versions 1.1 and newer*
   * *[[Part Cover Report]]* - Manually configures .NET coverage processing using PartCover (http://partcover.blogspot.com/) tool. *Only for versions 1.1 and newer*
