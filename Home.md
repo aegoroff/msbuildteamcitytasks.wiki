@@ -1,6 +1,6 @@
 MSBuild TeamCity Tasks Project provides useful tasks that can help to interact build script with JetBrains TeamCity. Some of these features include displaying real-time test results and customized statistics, changing the build status, and publishing artifacts before the build is finished.
 
-Current Version: *2.3* [[Version History]]
+Current Version: *2.4* [[Version History]]
 
 There are following tasks implemented:
   * [[Block Close]] - Block closing message.
@@ -9,6 +9,7 @@ There are following tasks implemented:
   * [[Build Progress Finish]] - Writes progress finish message into TeamCity log
   * [[Build Progress Message]] - Writes progress message into TeamCity log
   * [[Build Progress Start]] - Writes progress start message into TeamCity log
+  * [[Build Problem]] - To fail a build directly from the build script, a build problem should be reported. 
   * [[Build Status]] - Changing build status
   * [[Import Data]] - Third party data import.
   * [[Import Google Tests]] - Imports Google tests (http://code.google.com/p/googletest/) results in xml format into TC. *2.2 version supports only TC 6.5 and higher*

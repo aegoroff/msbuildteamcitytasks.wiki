@@ -1,5 +1,10 @@
 # List of project versions
 
+# Version 2.4 (22.06.2013)
+
+1. New task [[Build Problem]] (available since TC 7.1. Prior to TeamCity 7.1, this service message could have been used for changing build status to failed.)
+1. Various refactorings and fixes
+
 # Version 2.3 (22.02.2012)
 
 1. New task [[Set Parameter]]
