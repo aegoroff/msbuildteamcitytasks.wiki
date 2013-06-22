@@ -16,7 +16,7 @@
 
 # Version 2.1 (08.02.2011)
 
-aegoroff/msbuildteamcitytasks#9: Implemented. Introduced new tasks
+Issue #9 Implemented: Introduced new tasks
 
 1. [[Test Started]]
 1. [[Test Finished]]
