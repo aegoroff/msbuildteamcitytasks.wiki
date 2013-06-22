@@ -13,7 +13,7 @@ Configures .NET coverage processing using NCover 1.x tool
            NCoverExplorerPath="C:\Program Files\NCoverExplorer"
            XmlReportPath="D:\project\ncover.xml"
     />
-```	
+```
 Configures .NET coverage processing using NCover 1.x tool full example 
 ```xml
     <NCoverReport
