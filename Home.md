@@ -1,6 +1,6 @@
 MSBuild TeamCity Tasks Project provides useful tasks that can help to interact build script with JetBrains TeamCity. Some of these features include displaying real-time test results and customized statistics, changing the build status, and publishing artifacts before the build is finished.
 
-Current Version: *2.3* [[VersionHistory]]
+Current Version: *2.3* [[Version History]]
 
 There are following tasks implemented:
   * [[Block Close]] - Block closing message.
