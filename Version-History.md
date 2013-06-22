@@ -33,8 +33,8 @@ Issue #9 Implemented: Introduced new tasks
 
 # Version 2.0 beta (17.10.2010)
 
-1. New tasks that enables/disables service messages processing (available since TC 6.0) Issue #7
-1. New tasks that report compilation messages (available since TC 6.0)  #8 
+1. New tasks that enables/disables service messages processing (available since TC 6.0) (See issue #7)
+1. New tasks that report compilation messages (available since TC 6.0) (See issue #8)
 1. Many internal code refactorings
 
 # Version 2.0 alpha (14.09.2010)
