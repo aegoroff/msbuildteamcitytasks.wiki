@@ -1,0 +1,43 @@
+#summary List of project versions
+
+=Version 2.3 (22.02.2012)=
+ # New task [SetParameter]
+ # Migration to .NET 4.0
+
+=Version 2.2 (28.05.2011)=
+ # New report types from TeamCity 6.5 supported
+
+=Version 2.1 (08.02.2011)=
+ # New task [TestStarted] (Issue #9)
+ # New task [TestFinished] (Issue #9)
+ # New task [TestSuiteStarted] (Issue #9)
+ # New task [TestSuiteFinished] (Issue #9)
+ # New task [TestStdOut] (Issue #9)
+ # New task [TestStdErr] (Issue #9)
+ # New task [TestIgnored] (Issue #9)
+ # New task [TestFailed] (Issue #9)
+
+=Version 2.0 (11.12.2010)=
+ # Cosmetics and more testing in real environment without any fault
+
+=Version 2.0 beta (17.10.2010)=
+ # New tasks that enables/disables service messages processing (available since TC 6.0) Issue #7
+ # New tasks that report compilation messages (available since TC 6.0)  Issue #8
+ # Many internal code refactorings
+
+=Version 2.0 alpha (14.09.2010)=
+ # Migration to .NET Framework 3.5 (2.0 is not supported)
+ # Internal namespaces refactoring
+ # Internal code refactorings using .NET 3.5 new features like LINQ etc.
+ # More unit tests to improve quality
+
+=Version 1.1=
+ # New task [RunGoogleTests]
+ # New task [NCoverReport]
+ # New task [NCover3Report]
+ # New task [PartCoverReport]
+ # New task [RunPartCoverage]
+ # Code coverage improvements
+
+=Version 1.0=
+First public version
