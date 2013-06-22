@@ -16,14 +16,14 @@
 
 # Version 2.1 (08.02.2011)
 
-1. New task [[Test Started]] (Issue #9)
-1. New task [[Test Finished]] (Issue #9)
-1. New task [[Test Suite Started]] (Issue #9)
-1. New task [[Test Suite Finished]] (Issue #9)
-1. New task [[Test Std Out]] (Issue #9)
-1. New task [[Test Std Err]] (Issue #9)
-1. New task [[Test Ignored]] (Issue #9)
-1. New task [[Test Failed]] (Issue #9)
+1. New task [[Test Started]] ( #9 )
+1. New task [[Test Finished]] ( #9 )
+1. New task [[Test Suite Started]] ( #9 )
+1. New task [[Test Suite Finished]] ( #9 )
+1. New task [[Test Std Out]] ( #9 )
+1. New task [[Test Std Err]] ( #9 )
+1. New task [[Test Ignored]] ( #9 )
+1. New task [[Test Failed]] ( #9 )
 
 # Version 2.0 (11.12.2010)
 
@@ -32,7 +32,7 @@
 # Version 2.0 beta (17.10.2010)
 
 1. New tasks that enables/disables service messages processing (available since TC 6.0) Issue #7
-1. New tasks that report compilation messages (available since TC 6.0)  Issue #8
+1. New tasks that report compilation messages (available since TC 6.0)  #8 
 1. Many internal code refactorings
 
 # Version 2.0 alpha (14.09.2010)
