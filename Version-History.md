@@ -4,6 +4,7 @@
 
 1. New task [[Build Problem]] (available since TC 7.1. Prior to TeamCity 7.1, this service message could have been used for changing build status to failed.)
 1. Various refactorings and fixes
+1. Visual Studio 2010 help file visual style
 
 # Version 2.3 (22.02.2012)
 
