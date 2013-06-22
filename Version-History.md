@@ -16,14 +16,16 @@
 
 # Version 2.1 (08.02.2011)
 
-1. #9: New task [[Test Started]]
-1. #9: New task [[Test Finished]]
-1. #9: New task [[Test Suite Started]]
-1. #9: New task [[Test Suite Finished]]
-1. #9: New task [[Test Std Out]]
-1. #9: New task [[Test Std Err]]
-1. #9: New task [[Test Ignored]]
-1. #9: New task [[Test Failed]]
+#9: Implemented. Introduced new tasks
+
+1. [[Test Started]]
+1. [[Test Finished]]
+1. [[Test Suite Started]]
+1. [[Test Suite Finished]]
+1. [[Test Std Out]]
+1. [[Test Std Err]]
+1. [[Test Ignored]]
+1. [[Test Failed]]
 
 # Version 2.0 (11.12.2010)
 
