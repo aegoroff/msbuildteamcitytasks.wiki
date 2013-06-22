@@ -55,7 +55,7 @@ So as to use these tasks you have to:
  * Any Windows version where Microsoft .NET Framework 3.5 is supported.
  * JetBrains TeamCity 4.5 and newer
 
-## Requirements 2.3
+## Requirements 2.3 and 2.4
  * Microsoft .NET Framework 4.0
  * Any Windows version where Microsoft .NET Framework 4.0 is supported.
  * JetBrains TeamCity 4.5 and newer
