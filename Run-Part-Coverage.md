@@ -8,6 +8,7 @@ Since TeamCity 5.1 you can alternatively configure .NET coverage processing by m
 # Details
 
 Working example of code coverage using PartCover and imports test results into TC
+```xml
     <RunPartCoverage
         ToolPath='C:\Program Files\Gubka Bob\PartCover .NET 2.3'
         TargetPath='C:\Program Files\NUnit 2.5.2\bin\net-2.0\nunit-console.exe'
@@ -16,4 +17,4 @@ Working example of code coverage using PartCover and imports test results into T
         Includes='[MSBuild.TeamCity.Tasks]*'
         ReportXslts='C:\Program Files\Gubka Bob\PartCover .NET 2.3\xslt\Report By Class.xslt=>CoverageSummary.html'
     />
-    
+```

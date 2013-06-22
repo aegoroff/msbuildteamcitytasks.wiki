@@ -8,10 +8,14 @@ You can use special progress messages to mark long-running parts in a build scri
 # Details
 
 Writes progress start message into TeamCity log 
+```xml
     <BuildProgressStart Message="Message text" />
+```
 Writes progress start message into TeamCity log full example (with all optional attributes)
+```xml
     <BuildProgressStart
         IsAddTimestamp="true"
         FlowId="1"
         Message="Message text"
     />
+```

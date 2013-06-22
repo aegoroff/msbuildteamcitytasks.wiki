@@ -8,11 +8,15 @@ Since TeamCity 5.1 you can alternatively configure .NET coverage processing by m
 # Details
 
 Configures .NET coverage processing using PartCover tool
+```xml
     <PartCoverReport
         XmlReportPath="D:\project\partcover.xml"
     />
+```
 Configures .NET coverage processing using PartCover tool and xslt transformation rules 
+```xml
     <PartCoverReport
         ReportXslts="file.xslt=>generatedFileName.html;file1.xslt=>generatedFileName1.html"
         XmlReportPath="D:\project\partcover.xml"
     />
+```	

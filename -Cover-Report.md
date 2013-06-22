@@ -8,11 +8,14 @@ Since TeamCity 5.1 you can alternatively configure .NET coverage processing by m
 # Details
 
 Configures .NET coverage processing using NCover 1.x tool
+```xml
     <NCoverReport
            NCoverExplorerPath="C:\Program Files\NCoverExplorer"
            XmlReportPath="D:\project\ncover.xml"
     />
+```	
 Configures .NET coverage processing using NCover 1.x tool full example 
+```xml
     <NCoverReport
            NCoverExplorerPath="C:\Program Files\NCoverExplorer"
            XmlReportPath="D:\project\ncover.xml"
@@ -20,6 +23,7 @@ Configures .NET coverage processing using NCover 1.x tool full example
            ReportType="ModuleClassFunctionSummary"
            ReportOrder="0"
     />
+```
 ReportType property can accept following values: **None**, **ModuleSummary**, **ModuleNamespaceSummary**, **ModuleClassSummary**, **ModuleClassFunctionSummary**, **ModuleClassFunctionSummary**
 
 ReportOrder property can be:

@@ -9,10 +9,13 @@ Another cool feature of service messages is that now you can publish build artif
 # Details
 
 Publish several artifacts.
+```xml
     <PublishArtifacts
         Artifacts="File1.zip;File2.zip"
     />
+```
 or the same in more readable form:
+```xml
     <ItemGroup>
        <Artifact Include="File1.zip" />
        <Artifact Include="File2.zip" />
@@ -21,13 +24,17 @@ or the same in more readable form:
     <PublishArtifacts
         Artifacts="@(Artifact)"
     />
+```	
 Publish several artifacts full example (with all optional attributes)
+```xml
     <PublishArtifacts
         IsAddTimestamp="true"
         FlowId="1"
         Artifacts="File1.zip;File2.zip"
     />
+```	
 Publish several artifacts complex example
+```xml
     <ItemGroup>
         <Artifact Include="File1.zip" />
         <Artifact Include="File2.zip" />
@@ -36,3 +43,4 @@ Publish several artifacts complex example
     <PublishArtifacts
         Artifacts="@(Artifact)"
     />
+```	

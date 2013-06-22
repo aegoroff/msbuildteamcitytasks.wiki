@@ -8,13 +8,17 @@ Since TeamCity 5.1 you can alternatively configure .NET coverage processing by m
 # Details
 
 Configures .NET coverage processing using NCover3 tool 
+```xml
     <NCover3Report
            ToolPath="C:\Program Files\NCover3"
            XmlReportPath="D:\project\ncover3.xml"
     />
+```
 Configures .NET coverage processing using NCover3 tool and specifying arguments for NCover report generator
+```xml
     <NCover3Report
            ToolPath="C:\Program Files\NCover3"
            XmlReportPath="D:\project\ncover3.xml"
            Arguments="FullCoverageReport:Html:{teamcity.report.path}"
     />
+```

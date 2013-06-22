@@ -7,4 +7,6 @@ If you need for some reason to disable searching for service messages in output,
 # Details
 
 Disables message processing 
+```xml
     <DisableServiceMessages/>
+```

@@ -7,7 +7,9 @@ Starts reporting compilation messages using compiler specified. Available since 
 # Details
 
 Starts reporting compilation messages
+```xml
     <CompilationStarted Compiler="javac"/>
     <ReportMessage Text="compiler output" />
     <ReportMessage Text="compiler error" Status="ERROR"/>
     ...
+```

@@ -7,16 +7,22 @@ Indicates that test has been started. Optional CaptureStandardOutput boolean att
 # Details
 
 Starts a test
+```xml
     <TestStarted Name="test.name" />
+```
 Starts a test and captures standard output
+```xml
     <TestStarted
         Name="test.name"
         CaptureStandardOutput="true"
     />
+```
 Starts a test full example (with all optional attributes)
+```xml
     <TestStarted
         IsAddTimestamp="true"
         FlowId="1"
         Name="test.name"
         CaptureStandardOutput="true"
     />
+```

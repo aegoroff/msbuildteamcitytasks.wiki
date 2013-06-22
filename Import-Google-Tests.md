@@ -7,6 +7,7 @@ This task has been created because Google unit test framework (http://code.googl
 # Details
 
 Runs tests and imports test results into TeamCity
+```xml
     <Exec
            Command="TestExecutable.exe --gtest_output=xml:"
            Timeout="30000"
@@ -15,7 +16,9 @@ Runs tests and imports test results into TeamCity
     <ImportGoogleTests
            TestResultsPath="$(MSBuildProjectDirectory)\TestExecutable.xml"
     />
+```
 Runs tests and imports test results into TeamCity continues script excecution in case of failed tests
+```xml
     <Exec
            Command="TestExecutable.exe --gtest_output=xml:"
            Timeout="30000"
@@ -25,3 +28,4 @@ Runs tests and imports test results into TeamCity continues script excecution in
            ContinueOnFailures="true"
            TestResultsPath="$(MSBuildProjectDirectory)\TestExecutable.xml"
     />
+```	

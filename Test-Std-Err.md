@@ -7,14 +7,18 @@ Test output reporting (to be shown as the test result if the test fails). A test
 # Details
 
 Test output
+```xml
     <TestStdErr
         Name="test.name"
         Out="output"
     />
+```
 Test output full example (with all optional attributes)
+```xml
     <TestStdErr
         IsAddTimestamp="true"
         FlowId="1"
         Name="test.name"
         Out="output"
     />
+```

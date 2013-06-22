@@ -8,12 +8,15 @@ actual and expected attributes can be used for reporting comparison failure. The
 # Details
 
 Test failure message
+```xml
     <TestFailed 
         Name="testname"
         Message="failure message"
         Details="message and stack trace"
     />
+```
 Test failure message full example (with all optional attributes)
+```xml
     <TestFailed
         IsAddTimestamp="true"
         FlowId="1"
@@ -23,3 +26,4 @@ Test failure message full example (with all optional attributes)
         Actual="actual value"
         Expected="expected value"
     />
+```

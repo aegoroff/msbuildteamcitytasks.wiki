@@ -16,15 +16,23 @@ When specifying a build parameter's name, mind the prefix:
 The changed build parameters will also be available in dependent builds as %dep.*% properties.
 
 Sets build parameter "n1"
+```xml
     <SetParameter Name="n1" Value="value" />
+```
 Sets build parameter "n1" full example (with all optional attributes)
+```xml
     <SetParameter
         IsAddTimestamp="true"
         FlowId="1"
         Name="n1"
     	Value="v1"
     />
+```
 Sets environment variable VAR1
+```xml
     <SetParameter Name="env.VAR1" Value="value" />
+```
 Sets system property prop1
+```xml
     <SetParameter Name="system.prop1" Value="value" />
+```

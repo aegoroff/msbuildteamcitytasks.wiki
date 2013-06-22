@@ -7,7 +7,9 @@ Finishes reporting compilation messages using compiler specified. Available sinc
 # Details
 
 Finishes reporting compilation messages
+```xml
     ...
     <ReportMessage Text="compiler output" />
     <ReportMessage Text="compiler error" Status="ERROR"/>
     <CompilationFinished Compiler="javac"/>
+```

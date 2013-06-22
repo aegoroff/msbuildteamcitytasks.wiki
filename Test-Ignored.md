@@ -10,14 +10,18 @@ TestIgnored message can be reported without matching TestStarted and TestFinishe
 # Details
 
 Test ignore
+```xml
     <TestIgnored
         Name="testname"
         Message="Ignore comment"
     />
+```
 Test ignore full example (with all optional attributes)
+```xml
     <TestIgnored
         IsAddTimestamp="true"
         FlowId="1"
         Name="testname"
         Message="Ignore comment"
     />
+```
