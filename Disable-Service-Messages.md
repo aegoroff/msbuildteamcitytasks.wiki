@@ -1,11 +1,10 @@
-#summary Disables message processing 
+# Disables message processing 
 
-= Introduction =
+# Introduction
 
 If you need for some reason to disable searching for service messages in output, you can disable service messages search. Available since TC 6.0.
 
-= Details =
+# Details
+
 Disables message processing 
-{{{
-<DisableServiceMessages/>
-}}}
+    <DisableServiceMessages/>
