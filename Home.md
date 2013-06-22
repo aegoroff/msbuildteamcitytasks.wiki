@@ -42,17 +42,17 @@ So as to use these tasks you have to:
 <Import Project="$(MSBuildExtensionsPath)\MSBuildTeamCityTasks\MSBuild.TeamCity.Tasks.Targets"/>
 ```
 
-=Requirements 1.1=
+# Requirements 1.1=
  * Microsoft .NET Framework 2.0 
  * Any Windows version where Microsoft .NET Framework 2.0 is supported.
  * JetBrains TeamCity 4.5 and newer
 
-=Requirements 2.1 and 2.2=
+# Requirements 2.1 and 2.2=
  * Microsoft .NET Framework 3.5 
  * Any Windows version where Microsoft .NET Framework 3.5 is supported.
  * JetBrains TeamCity 4.5 and newer
 
-=Requirements 2.3=
+# Requirements 2.3=
  * Microsoft .NET Framework 4.0
  * Any Windows version where Microsoft .NET Framework 4.0 is supported.
  * JetBrains TeamCity 4.5 and newer
