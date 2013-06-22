@@ -16,14 +16,14 @@
 
 # Version 2.1 (08.02.2011)
 
-1. New task [[Test Started]] ( #9 )
-1. New task [[Test Finished]] ( #9 )
-1. New task [[Test Suite Started]] ( #9 )
-1. New task [[Test Suite Finished]] ( #9 )
-1. New task [[Test Std Out]] ( #9 )
-1. New task [[Test Std Err]] ( #9 )
-1. New task [[Test Ignored]] ( #9 )
-1. New task [[Test Failed]] ( #9 )
+1. #9: New task [[Test Started]]
+1. #9: New task [[Test Finished]]
+1. #9: New task [[Test Suite Started]]
+1. #9: New task [[Test Suite Finished]]
+1. #9: New task [[Test Std Out]]
+1. #9: New task [[Test Std Err]]
+1. #9: New task [[Test Ignored]]
+1. #9: New task [[Test Failed]]
 
 # Version 2.0 (11.12.2010)
 
@@ -45,7 +45,8 @@
 # Version 1.1
 
 1. New task [[Run Google Tests]]
-1. New task [1. New task [NCover3Report](NCoverReport])
+1. New task [[Cover3 Report]]
+1. New task [[Cover3 Report]]
 1. New task [[Part Cover Report]]
 1. New task [[Run Part Coverage]]
 1. Code coverage improvements
