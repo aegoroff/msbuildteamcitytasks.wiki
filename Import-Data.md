@@ -26,21 +26,27 @@ Supported Type attribute values are:
 
 
 Imports data from FxCop generated file
+```xml
     <ImportData
         Type="FxCop"
         Path="C:\FxCop.xml" 
     />
+```
 Imports data from FxCop generated file full example (with all optional attributes)
+```xml
     <ImportData
         IsAddTimestamp="true"
         FlowId="1"
         Type="FxCop"
         Path="C:\FxCop.xml" 
     />
+```
 Imports data from NCover generated file
+```xml
     <ImportData
         Type="dotNetCoverage"
         Path="C:\Ncover.xml" 
         Tool="ncover" 
     />
+```
 **IMPORTANT NOTE:** If you set Tool property you must set Type to **dotNetCoverage** because it's the only type that supports this. If you set it to other type you'll get an exception
