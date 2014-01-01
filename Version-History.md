@@ -1,5 +1,13 @@
 # List of project versions
 
+# Version 2.4.1 (01.01.2014)
+
+1. findBugsHome attrubute for the [[Import Data]] task added (if importing Find Bugs report)
+1. Оbsolete RunPartCoverage task removed
+1. Support verbose, parseOutOfDate and whenNoDataPublished attributes in [[Import Data]], [[Import Google Tests]] tasks added
+
+This release can be downloaded from Releases tab
+
 # Version 2.4 (22.06.2013)
 
 1. New task [[Build Problem]] (available since TC 7.1. Prior to TeamCity 7.1, this service message could have been used for changing build status to failed.)
