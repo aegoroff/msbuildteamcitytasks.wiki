@@ -2,7 +2,7 @@ MSBuild TeamCity Tasks Project provides useful tasks that can help to interact b
 
 Binary versions can be downloaded from here https://code.google.com/p/msbuildteamcitytasks/downloads/list
 
-Current Version: *2.4* [[Version History]]
+Current Version: *2.4.1* [[Version History]]
 
 There are following tasks implemented:
   * [[Block Close]] - Block closing message.
