@@ -1,6 +1,6 @@
 MSBuild TeamCity Tasks Project provides useful tasks that can help to interact build script with JetBrains TeamCity. Some of these features include displaying real-time test results and customized statistics, changing the build status, and publishing artifacts before the build is finished.
 
-Binary versions can be downloaded from here https://code.google.com/p/msbuildteamcitytasks/downloads/list
+Old Binary versions can be downloaded from https://code.google.com/p/msbuildteamcitytasks/downloads/list current versions from https://github.com/aegoroff/msbuildteamcitytasks/releases
 
 Current Version: *2.4.1* [[Version History]]
 
