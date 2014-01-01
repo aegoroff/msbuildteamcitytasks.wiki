@@ -22,7 +22,6 @@ There are following tasks implemented:
   * *[[Cover Report]]* - Manually configures .NET coverage processing using NCover 1.x tool. *Only for versions 1.1 and newer*
   * *[[Cover3 Report]]* - Manually configures .NET coverage processing using NCover 3 tool. *Only for versions 1.1 and newer*
   * *[[Part Cover Report]]* - Manually configures .NET coverage processing using PartCover (http://partcover.blogspot.com/) tool. *Only for versions 1.1 and newer*
-  * *[[Run Part Coverage]]* - Runs code coverage using PartCover tool (http://partcover.blogspot.com/) and exports results into TC. *Only for versions 1.1 and newer*
   * *[[Enable Service Messages]]* - Enables message processing that has been disabled before. *Only for versions 2.0 and newer*. Available since TC 6.0.
   * *[[Disable Service Messages]]* - Disables message processing. *Only for versions 2.0 and newer*. Available since TC 6.0
   * *[[Compilation Started]]* - Starts reporting compilation messages using compiler specified. *Only for versions 2.0 and newer*. Available since TC 6.0.
