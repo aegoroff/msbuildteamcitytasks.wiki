@@ -6,7 +6,7 @@
 1. Оbsolete RunPartCoverage task removed
 1. Support verbose, parseOutOfDate and whenNoDataPublished attributes in [[Import Data]], [[Import Google Tests]] tasks added
 
-This release can be downloaded from Releases tab
+This release can be downloaded from https://github.com/aegoroff/msbuildteamcitytasks/releases/tag/v2.4.1
 
 # Version 2.4 (22.06.2013)
 
