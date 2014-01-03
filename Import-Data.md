@@ -50,3 +50,13 @@ Imports data from NCover generated file
     />
 ```
 **IMPORTANT NOTE:** If you set Tool property you must set Type to **dotNetCoverage** because it's the only type that supports this. If you set it to other type you'll get an exception
+
+Imports data from FindBugs generated file
+```xml
+    <ImportData
+       Type="findBugs"
+       Path="C:\fb report.xml" 
+       FindBugsHome="c:\find bugs" 
+    />
+```
+**IMPORTANT NOTE:** FindBugsHome property must be set in case of importing from FindBugs. Don't set this property for other imports if so the exception will be thrown.
