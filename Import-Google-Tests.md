@@ -29,7 +29,7 @@ Runs tests and imports test results into TeamCity continues script excecution in
            TestResultsPath="$(MSBuildProjectDirectory)\TestExecutable.xml"
     />
 ```
-Runs tests and imports test results into TeamCity using verbose output and failure result if no data produced on execution
+Runs tests and imports test results into TC using verbose output into build log and user defined action if no data present
 ```xml
     <Exec
         Command="TestExecutable.exe --gtest_output=xml:"
