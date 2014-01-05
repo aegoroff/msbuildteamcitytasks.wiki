@@ -28,4 +28,17 @@ Runs tests and imports test results into TeamCity continues script excecution in
            ContinueOnFailures="true"
            TestResultsPath="$(MSBuildProjectDirectory)\TestExecutable.xml"
     />
-```	
+```
+Runs tests and imports test results into TeamCity using verbose output and failure result if no data produced on execution
+```xml
+    <Exec
+        Command="TestExecutable.exe --gtest_output=xml:"
+        Timeout="30000"
+        IgnoreExitCode="true"
+    />
+    <ImportGoogleTests
+        TestResultsPath="$(MSBuildProjectDirectory)\TestExecutable.xml"
+        WhenNoDataPublished="error"
+        Verbose="true"
+    />
+```
