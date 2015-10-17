@@ -1,5 +1,13 @@
 # List of project versions
 
+# Version 2.5.49 (14.10.2015)
+
+1. VS 2013 Style help.
+1. Building on appveyor.com
+1. Run OpenCover task improvements
+
+This release can be downloaded from https://github.com/aegoroff/msbuildteamcitytasks/releases/tag/v2.5.49.0
+
 # Version 2.4.1 (01.01.2014)
 
 1. findBugsHome attrubute for the [[Import Data]] task added (if importing Find Bugs report)
