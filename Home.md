@@ -2,7 +2,7 @@ MSBuild TeamCity Tasks Project provides useful tasks that can help to interact b
 
 Old Binary versions can be downloaded from https://code.google.com/p/msbuildteamcitytasks/downloads/list current versions from https://github.com/aegoroff/msbuildteamcitytasks/releases
 
-Current Version: *2.5.49* [[Version History]]
+Current Version: *2.6.73* [[Version History]]
 
 There are following tasks implemented:
   * [[Block Close]] - Block closing message.
@@ -56,5 +56,10 @@ So as to use these tasks you have to:
 
 ## Requirements from 2.3 to 2.5
  * Microsoft .NET Framework 4.0
+ * Any Windows version where Microsoft .NET Framework 4.0 is supported.
+ * JetBrains TeamCity 4.5 and newer
+
+## Requirements 2.6
+ * Microsoft .NET Framework 4.5
  * Any Windows version where Microsoft .NET Framework 4.0 is supported.
  * JetBrains TeamCity 4.5 and newer
