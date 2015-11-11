@@ -2,9 +2,9 @@
 
 # Version 2.6.73 (11.11.2015)
 
-1. #10 Documentation shortcut in MSBuild TeamCity Tasks shortcut folder isn't deleted on upgrade fixed
-1. #18 .NET 4.5 runtime requirement
-1. #19 xNunit framework for unit testing
+1. Documentation shortcut in MSBuild TeamCity Tasks shortcut folder isn't deleted on upgrade fixed
+1. .NET 4.5 runtime requirement
+1. xNunit framework for unit testing
 1. Option not to report OpenCover statistic into teamcity
 
 
